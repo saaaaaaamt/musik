@@ -21,5 +21,6 @@
     <podcast:episode>1</podcast:episode>
     <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend-2/01-dein-boyfriend-sped-up.mp3" length="4560099" type="audio/mpeg"/>
   </item>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
 </channel>
 </rss>

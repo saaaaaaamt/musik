@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>SAMT</title>
+  <itunes:author>SAMT</itunes:author>
+  <description>SAMT ist ein queer pop Projekt aus Hannover</description>
+  <link>https://saaaaaaamt.github.io/musik/artist-samt/feed.xml</link>
+  <atom:link href="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://saaaaaaamt.github.io/musik/artist-samt/foto-5319a600.jpg"/>
+  <podcast:guid>845e8403-33a7-531f-99ba-ff5692cf8ac4</podcast:guid>
+  <podcast:medium>publisher</podcast:medium>
+  <podcast:remoteItem medium="music" feedGuid="fad709bc-aa24-5c39-8093-b0e6c2a8d8a1" feedUrl="https://saaaaaaamt.github.io/musik/dein-boyfriend/feed.xml"/>
+  <podcast:remoteItem medium="music" feedGuid="7ecaf214-4eee-50ac-b87d-c8dfd0150958" feedUrl="https://saaaaaaamt.github.io/musik/dein-boyfriend-2/feed.xml"/>
+</channel>
+</rss>

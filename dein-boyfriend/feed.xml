@@ -30,5 +30,6 @@
     <podcast:episode>2</podcast:episode>
     <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/02-rockstar-girl-30sec-snippet.mp3" length="961489" type="audio/mpeg"/>
   </item>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
 </channel>
 </rss>
