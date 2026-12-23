@@ -11,6 +11,7 @@
   <itunes:image href="https://saaaaaaamt.github.io/musik/artist-samt/foto-5319a600.jpg"/>
   <podcast:guid>845e8403-33a7-531f-99ba-ff5692cf8ac4</podcast:guid>
   <podcast:medium>publisher</podcast:medium>
+  <podcast:remoteItem medium="music" feedGuid="4d2c5eb3-11c1-52ed-accb-acc4fc700dce" feedUrl="https://saaaaaaamt.github.io/musik/rockstar-girl/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="fad709bc-aa24-5c39-8093-b0e6c2a8d8a1" feedUrl="https://saaaaaaamt.github.io/musik/dein-boyfriend/feed.xml"/>
 </channel>
 </rss>
