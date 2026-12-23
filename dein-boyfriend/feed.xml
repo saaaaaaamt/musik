@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Dein Boyfriend</title>
+  <itunes:author>SAMT</itunes:author>
+  <description>Song übers Küssen von Boyfriends</description>
+  <link>https://saaaaaaamt.github.io/musik/dein-boyfriend/</link>
+  <atom:link href="https://saaaaaaamt.github.io/musik/dein-boyfriend/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://saaaaaaamt.github.io/musik/dein-boyfriend/cover-11e8a91e.jpg"/>
+  <image><url>https://saaaaaaamt.github.io/musik/dein-boyfriend/cover-11e8a91e.jpg</url><title>Dein Boyfriend</title><link>https://saaaaaaamt.github.io/musik/dein-boyfriend/</link></image>
+  <podcast:guid>fad709bc-aa24-5c39-8093-b0e6c2a8d8a1</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <item>
+    <title>Dein Boyfriend Master V3</title>
+    <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/01-dein-boyfriend-master-v3.mp3</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    <itunes:duration>179</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/01-dein-boyfriend-master-v3.mp3" length="5717014" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
