@@ -14,7 +14,7 @@
   <podcast:medium>music</podcast:medium>
   <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
   <item>
-    <title>Dein Boyfriend Master V3</title>
+    <title>Dein Boyfriend</title>
     <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/01-dein-boyfriend-master-v3.mp3</guid>
     <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
     <itunes:duration>179</itunes:duration>
@@ -23,7 +23,7 @@
     <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/01-dein-boyfriend-master-v3.mp3" length="5717014" type="audio/mpeg"/>
   </item>
   <item>
-    <title>Dein Boyfriend Sped Up Master 24bit</title>
+    <title>Dein Boyfriend - Turbo Remix</title>
     <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/02-dein-boyfriend-sped-up-master-24bit.mp3</guid>
     <pubDate>Wed, 23 Dec 2026 20:26:06 GMT</pubDate>
     <itunes:duration>142</itunes:duration>
