@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dein Boyfriend – SAMT</title>
+<meta name="description" content="Album von SAMT, 1 Song. Anhören und abonnieren.">
+<meta property="og:type" content="music.album">
+<meta property="og:title" content="Dein Boyfriend – SAMT">
+<meta property="og:description" content="Album von SAMT, 1 Song. Anhören und abonnieren.">
+<meta property="og:url" content="https://saaaaaaamt.github.io/musik/dein-boyfriend-2/">
+<meta property="og:image" content="https://saaaaaaamt.github.io/musik/dein-boyfriend-2/cover-eddbe824.jpg">
+<link rel="icon" href="cover-eddbe824.jpg">
+<link rel="apple-touch-icon" href="cover-eddbe824.jpg">
+<meta name="theme-color" content="#050007">
+<link rel="alternate" type="application/rss+xml" title="Dein Boyfriend" href="feed.xml">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:#050007;color:#ffffff;font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1040px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 20px 60px;display:grid;gap:32px}
+@media(min-width:800px){main{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:64px;padding-top:72px}.bild{position:sticky;top:40px;align-self:start}}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.links .btn{flex:1 1 210px}.links .klein{flex:1 1 100%}
+.cover{display:block;width:100%;height:auto;border-radius:6px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-.025em;margin:0;text-wrap:balance;overflow-wrap:break-word}
+.band{font-size:22px;margin:8px 0 0}
+ol{list-style:none;margin:28px 0 0;padding:0}
+li button{display:flex;gap:16px;align-items:baseline;width:100%;min-height:54px;padding:14px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+li .n{width:24px;flex:none;opacity:.75;font-variant-numeric:tabular-nums}li .t{flex:1;overflow-wrap:break-word}li .d{opacity:.75;font-variant-numeric:tabular-nums}
+li .t small{display:block;opacity:.75;font-size:15px}
+li button[aria-current]{font-weight:700}
+.btn{display:block;width:100%;min-height:54px;padding:14px 20px;border:1.5px solid currentColor;border-radius:27px;background:none;color:inherit;font:inherit;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;cursor:pointer}
+.btn.voll{background:#ffffff;color:#050007;border-color:#ffffff}
+audio{width:100%;margin-top:22px;display:block}
+.klein{font-size:15px;opacity:.85;margin:0}.klein a{color:inherit}
+.text{white-space:pre-line;max-width:62ch;margin:30px 0 0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<div class="bild"><img class="cover" src="cover-eddbe824.jpg" alt="Cover von Dein Boyfriend">
+</div>
+<div>
+<h1>Dein Boyfriend</h1>
+<p class="band">SAMT</p>
+<div class="links">
+<a class="btn voll" href="https://musiktunnel.de/app/#abo-https%3A%2F%2Fsaaaaaaamt.github.io%2Fmusik%2Fdein-boyfriend-2%2Ffeed.xml">In Musiktunnel abonnieren</a>
+<button class="btn" id="kopie" type="button">Adresse kopieren</button>
+</div>
+<audio id="ton" controls preload="none" src="01-dein-boyfriend-sped-up.mp3"></audio>
+<ol>
+<li><button type="button" data-src="01-dein-boyfriend-sped-up.mp3" data-titel="Dein Boyfriend Sped Up" data-band="SAMT"><span class="n">1</span><span class="t">Dein Boyfriend Sped Up</span><span class="d">2:22</span></button></li>
+</ol>
+
+<p class="klein" style="margin-top:30px">Du nutzt Musiktunnel vom Home-Bildschirm oder als Programm? Kopiere die Adresse und füge sie dort ein. Das Album läuft auch in <a href="feed.xml">Podcast-Apps</a>.</p>
+</div>
+</main>
+<script>
+var ton = document.getElementById('ton'), songs = [].slice.call(document.querySelectorAll('li button')), jetzt = 0;
+function zeige() { songs.forEach(function (b, i) { i === jetzt ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'); }); }
+function spiele(i) {
+  jetzt = i; ton.src = songs[i].dataset.src; ton.play().catch(function () {}); zeige();
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: songs[i].dataset.titel, artist: songs[i].dataset.band, album: document.querySelector('h1').textContent, artwork: [].slice.call(document.querySelectorAll('.cover')).map(function (c) { return { src: c.src }; }) });
+}
+songs.forEach(function (b, i) { b.onclick = function () { i === jetzt && ton.currentTime ? (ton.paused ? ton.play() : ton.pause()) : spiele(i); }; });
+ton.onended = function () { if (jetzt + 1 < songs.length) spiele(jetzt + 1); };
+ton.onplay = zeige;
+document.getElementById('kopie').onclick = function () {
+  var b = this, adresse = location.protocol === 'file:' ? 'https://saaaaaaamt.github.io/musik/dein-boyfriend-2/' : location.href.split(/[?#]/)[0];
+  navigator.clipboard.writeText(adresse).then(function () { b.textContent = 'Kopiert'; setTimeout(function () { b.textContent = 'Adresse kopieren'; }, 2500); }, function () { prompt('Adresse des Albums', adresse); });
+};
+</script>
+</body>
+</html>
