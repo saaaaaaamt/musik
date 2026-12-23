@@ -12,6 +12,7 @@
   <image><url>https://saaaaaaamt.github.io/musik/dein-boyfriend/cover-11e8a91e.jpg</url><title>Dein Boyfriend</title><link>https://saaaaaaamt.github.io/musik/dein-boyfriend/</link></image>
   <podcast:guid>fad709bc-aa24-5c39-8093-b0e6c2a8d8a1</podcast:guid>
   <podcast:medium>music</podcast:medium>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
   <item>
     <title>Dein Boyfriend Master V3</title>
     <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/01-dein-boyfriend-master-v3.mp3</guid>
@@ -22,14 +23,13 @@
     <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/01-dein-boyfriend-master-v3.mp3" length="5717014" type="audio/mpeg"/>
   </item>
   <item>
-    <title>Rockstar Girl - 30sec - Snippet</title>
-    <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/02-rockstar-girl-30sec-snippet.mp3</guid>
-    <pubDate>Wed, 23 Dec 2026 20:06:27 GMT</pubDate>
-    <itunes:duration>30</itunes:duration>
+    <title>Dein Boyfriend Sped Up Master 24bit</title>
+    <guid isPermaLink="false">fad709bc-aa24-5c39-8093-b0e6c2a8d8a1/02-dein-boyfriend-sped-up-master-24bit.mp3</guid>
+    <pubDate>Wed, 23 Dec 2026 20:26:06 GMT</pubDate>
+    <itunes:duration>142</itunes:duration>
     <itunes:episode>2</itunes:episode>
     <podcast:episode>2</podcast:episode>
-    <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/02-rockstar-girl-30sec-snippet.mp3" length="961489" type="audio/mpeg"/>
+    <enclosure url="https://saaaaaaamt.github.io/musik/dein-boyfriend/02-dein-boyfriend-sped-up-master-24bit.mp3" length="4560125" type="audio/mpeg"/>
   </item>
-  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
 </channel>
 </rss>
