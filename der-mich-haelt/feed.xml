@@ -14,13 +14,13 @@
   <podcast:medium>music</podcast:medium>
   <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
   <item>
-    <title>Halt (wo?) - Master (V6)</title>
-    <guid isPermaLink="false">dab20082-1880-5390-8695-541fada27916/01-halt-wo-master-v6.mp3</guid>
-    <pubDate>Fri, 01 Nov 2024 12:00:00 GMT</pubDate>
+    <title>Der Mich Hält</title>
+    <guid isPermaLink="false">dab20082-1880-5390-8695-541fada27916/01-der-mich-haelt.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 22:41:23 GMT</pubDate>
     <itunes:duration>175</itunes:duration>
     <itunes:episode>1</itunes:episode>
     <podcast:episode>1</podcast:episode>
-    <enclosure url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-halt-wo-master-v6.mp3" length="5603327" type="audio/mpeg"/>
+    <enclosure url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.mp3" length="5603305" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
