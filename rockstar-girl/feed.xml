@@ -31,5 +31,23 @@
     <podcast:episode>2</podcast:episode>
     <enclosure url="https://saaaaaaamt.github.io/musik/rockstar-girl/02-rockstar-girl-demo.mp3" length="3312243" type="audio/mpeg"/>
   </item>
+  <item>
+    <title>Rockstar Girl - Piano Version</title>
+    <guid isPermaLink="false">4d2c5eb3-11c1-52ed-accb-acc4fc700dce/03-rockstar-girl-piano-version.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 14:46:39 GMT</pubDate>
+    <itunes:duration>221</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <podcast:episode>3</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/rockstar-girl/03-rockstar-girl-piano-version.mp3" length="8936318" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Rockstar Girl - Live @ Hype&#38;Friends Festival 2023</title>
+    <guid isPermaLink="false">4d2c5eb3-11c1-52ed-accb-acc4fc700dce/04-rockstar-girl-live-hype-friends-festival-2023.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 14:47:39 GMT</pubDate>
+    <itunes:duration>186</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <podcast:episode>4</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/rockstar-girl/04-rockstar-girl-live-hype-friends-festival-2023.mp3" length="7537346" type="audio/mpeg"/>
+  </item>
 </channel>
 </rss>
