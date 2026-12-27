@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Narzisse EP - demos</title>
+  <itunes:author>SAMT</itunes:author>
+  <description>Narzisse EP - demos von SAMT</description>
+  <link>https://saaaaaaamt.github.io/musik/narzisse-ep-demos/</link>
+  <atom:link href="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/cover-bc7819e1.jpg"/>
+  <image><url>https://saaaaaaamt.github.io/musik/narzisse-ep-demos/cover-bc7819e1.jpg</url><title>Narzisse EP - demos</title><link>https://saaaaaaamt.github.io/musik/narzisse-ep-demos/</link></image>
+  <podcast:guid>764040a8-037f-5f21-8564-fb80fe030606</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
+  <item>
+    <title>Intro - Demo (V1)</title>
+    <guid isPermaLink="false">764040a8-037f-5f21-8564-fb80fe030606/01-intro-demo-v1.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+    <itunes:duration>130</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/01-intro-demo-v1.mp3" length="2605369" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Rockstar Girl - Produktion - Demo (V9.1)</title>
+    <guid isPermaLink="false">764040a8-037f-5f21-8564-fb80fe030606/02-rockstar-girl-produktion-demo-v9-1.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 12:01:00 GMT</pubDate>
+    <itunes:duration>165</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <podcast:episode>2</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/02-rockstar-girl-produktion-demo-v9-1.mp3" length="3312243" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Dein Boyfriend - Demo (V1)</title>
+    <guid isPermaLink="false">764040a8-037f-5f21-8564-fb80fe030606/03-dein-boyfriend-demo-v1.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 12:02:00 GMT</pubDate>
+    <itunes:duration>197</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <podcast:episode>3</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/03-dein-boyfriend-demo-v1.mp3" length="7902976" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Niemand Sein Production #5</title>
+    <guid isPermaLink="false">764040a8-037f-5f21-8564-fb80fe030606/04-niemand-sein-production-5.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 12:03:00 GMT</pubDate>
+    <itunes:duration>161</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <podcast:episode>4</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/04-niemand-sein-production-5.mp3" length="5141916" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Herz - Writing (V6)</title>
+    <guid isPermaLink="false">764040a8-037f-5f21-8564-fb80fe030606/05-herz-writing-v6.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 12:04:00 GMT</pubDate>
+    <itunes:duration>172</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <podcast:episode>5</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/05-herz-writing-v6.mp3" length="6886336" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
