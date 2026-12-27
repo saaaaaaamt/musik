@@ -12,8 +12,8 @@
   <podcast:image href="https://saaaaaaamt.github.io/musik/artist-samt/banner-88f059a6.jpg" purpose="banner" aspect-ratio="3/1"/>
   <podcast:guid>845e8403-33a7-531f-99ba-ff5692cf8ac4</podcast:guid>
   <podcast:medium>publisher</podcast:medium>
+  <podcast:remoteItem medium="music" feedGuid="fad709bc-aa24-5c39-8093-b0e6c2a8d8a1" feedUrl="https://saaaaaaamt.github.io/musik/dein-boyfriend/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="764040a8-037f-5f21-8564-fb80fe030606" feedUrl="https://saaaaaaamt.github.io/musik/narzisse-ep-demos/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="4d2c5eb3-11c1-52ed-accb-acc4fc700dce" feedUrl="https://saaaaaaamt.github.io/musik/rockstar-girl/feed.xml"/>
-  <podcast:remoteItem medium="music" feedGuid="fad709bc-aa24-5c39-8093-b0e6c2a8d8a1" feedUrl="https://saaaaaaamt.github.io/musik/dein-boyfriend/feed.xml"/>
 </channel>
 </rss>
