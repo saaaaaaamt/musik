@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Random Demos 1</title>
+  <itunes:author>SAMT</itunes:author>
+  <description>Random Demos 1 von SAMT</description>
+  <link>https://saaaaaaamt.github.io/musik/random-demos-1/</link>
+  <atom:link href="https://saaaaaaamt.github.io/musik/random-demos-1/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://saaaaaaamt.github.io/musik/random-demos-1/cover-62c1deee.jpg"/>
+  <image><url>https://saaaaaaamt.github.io/musik/random-demos-1/cover-62c1deee.jpg</url><title>Random Demos 1</title><link>https://saaaaaaamt.github.io/musik/random-demos-1/</link></image>
+  <podcast:guid>52972115-c611-598c-bd43-8674dcca8ff6</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="845e8403-33a7-531f-99ba-ff5692cf8ac4" feedUrl="https://saaaaaaamt.github.io/musik/artist-samt/feed.xml"/></podcast:publisher>
+  <item>
+    <title>Song from Sam (V2.1)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/01-song-from-sam-v2-1.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:00:00 GMT</pubDate>
+    <itunes:duration>207</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/01-song-from-sam-v2-1.mp3" length="6638188" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Raucher Premix3</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/02-raucher-premix3.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:01:00 GMT</pubDate>
+    <itunes:duration>247</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <podcast:episode>2</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/02-raucher-premix3.mp3" length="7903759" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Tunesia</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/03-tunesia.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:02:00 GMT</pubDate>
+    <itunes:duration>203</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <podcast:episode>3</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/03-tunesia.mp3" length="17774761" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Don&#39;t Fucking Do this - Master (V1)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/04-dont-fucking-do-this-master-v1.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:03:00 GMT</pubDate>
+    <itunes:duration>190</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <podcast:episode>4</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/04-dont-fucking-do-this-master-v1.mp3" length="6071466" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Insta Intro (V6)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/05-insta-intro-v6.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:04:00 GMT</pubDate>
+    <itunes:duration>30</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <podcast:episode>5</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/05-insta-intro-v6.mp3" length="961459" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Let you go</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/06-let-you-go.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:05:00 GMT</pubDate>
+    <itunes:duration>29</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <podcast:episode>6</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/06-let-you-go.mp3" length="593536" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>little crush - Guitar REC Mix (V1)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/07-little-crush-guitar-rec-mix-v1.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:06:00 GMT</pubDate>
+    <itunes:duration>166</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <podcast:episode>7</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/07-little-crush-guitar-rec-mix-v1.mp3" length="3326871" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Stop Callin Me - Writing (V1)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/08-stop-callin-me-writing-v1.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:07:00 GMT</pubDate>
+    <itunes:duration>73</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <podcast:episode>8</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/08-stop-callin-me-writing-v1.mp3" length="1473376" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>This is it - Produktion (V2)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/09-this-is-it-produktion-v2.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:08:00 GMT</pubDate>
+    <itunes:duration>208</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <podcast:episode>9</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/09-this-is-it-produktion-v2.mp3" length="4156576" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>WTF - Mix (V1.2)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/10-wtf-mix-v1-2.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:09:00 GMT</pubDate>
+    <itunes:duration>203</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <podcast:episode>10</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/10-wtf-mix-v1-2.mp3" length="4069696" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>You are going alone</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/11-you-are-going-alone.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:10:00 GMT</pubDate>
+    <itunes:duration>186</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <podcast:episode>11</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/11-you-are-going-alone.mp3" length="3725056" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Zieh mich runter - Demo</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/12-zieh-mich-runter-demo.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:11:00 GMT</pubDate>
+    <itunes:duration>203</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <podcast:episode>12</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/12-zieh-mich-runter-demo.mp3" length="8130268" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Gues What Hook Loop (V1.2)</title>
+    <guid isPermaLink="false">52972115-c611-598c-bd43-8674dcca8ff6/13-gues-what-hook-loop-v1-2.mp3</guid>
+    <pubDate>Wed, 01 Jan 2025 12:12:00 GMT</pubDate>
+    <itunes:duration>189</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <podcast:episode>13</podcast:episode>
+    <enclosure url="https://saaaaaaamt.github.io/musik/random-demos-1/13-gues-what-hook-loop-v1-2.mp3" length="3780736" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
