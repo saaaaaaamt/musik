@@ -12,6 +12,7 @@
   <podcast:image href="https://saaaaaaamt.github.io/musik/artist-samt/banner-88f059a6.jpg" purpose="banner" aspect-ratio="3/1"/>
   <podcast:guid>845e8403-33a7-531f-99ba-ff5692cf8ac4</podcast:guid>
   <podcast:medium>publisher</podcast:medium>
+  <podcast:remoteItem medium="music" feedGuid="dab20082-1880-5390-8695-541fada27916" feedUrl="https://saaaaaaamt.github.io/musik/der-mich-haelt/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="52972115-c611-598c-bd43-8674dcca8ff6" feedUrl="https://saaaaaaamt.github.io/musik/random-demos-1/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="bed302af-830c-5a99-b98c-81c5c1935f2c" feedUrl="https://saaaaaaamt.github.io/musik/random-voice-notes-1/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="f15af6e0-cd81-5db6-8350-ea1752958f8e" feedUrl="https://saaaaaaamt.github.io/musik/alone-on-christmas/feed.xml"/>
