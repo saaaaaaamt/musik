@@ -16,12 +16,12 @@
   <item>
     <title>Der Mich Hält</title>
     <guid isPermaLink="false">dab20082-1880-5390-8695-541fada27916/01-der-mich-haelt.mp3</guid>
-    <pubDate>Sun, 27 Dec 2026 22:41:23 GMT</pubDate>
+    <pubDate>Wed, 27 Nov 2024 12:00:00 GMT</pubDate>
     <itunes:duration>175</itunes:duration>
     <itunes:episode>1</itunes:episode>
     <podcast:episode>1</podcast:episode>
     <enclosure url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.mp3" length="5603305" type="audio/mpeg"/>
-    <podcast:transcript url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.txt" type="text/plain"/>
+    <podcast:transcript url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.lrc" type="application/x-lrc" rel="captions"/>
   </item>
 </channel>
 </rss>
