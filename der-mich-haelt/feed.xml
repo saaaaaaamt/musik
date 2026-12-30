@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:musiktunnel="https://musiktunnel.de/feed/1">
 <channel>
   <title>Der Mich Hält</title>
   <itunes:author>SAMT</itunes:author>
-  <description>Der Mich Hält von SAMT</description>
+  <description>Der Mich Hält by SAMT</description>
   <link>https://saaaaaaamt.github.io/musik/der-mich-haelt/</link>
   <atom:link href="https://saaaaaaamt.github.io/musik/der-mich-haelt/feed.xml" rel="self" type="application/rss+xml"/>
-  <language>de</language>
+  <language>en</language>
   <generator>Musiktunnel Album-Packer</generator>
   <itunes:image href="https://saaaaaaamt.github.io/musik/der-mich-haelt/cover-d4093f38.jpg"/>
   <image><url>https://saaaaaaamt.github.io/musik/der-mich-haelt/cover-d4093f38.jpg</url><title>Der Mich Hält</title><link>https://saaaaaaamt.github.io/musik/der-mich-haelt/</link></image>
@@ -21,6 +21,7 @@
     <itunes:episode>1</itunes:episode>
     <podcast:episode>1</podcast:episode>
     <enclosure url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.mp3" length="5603305" type="audio/mpeg"/>
+    <podcast:transcript url="https://saaaaaaamt.github.io/musik/der-mich-haelt/01-der-mich-haelt.txt" type="text/plain"/>
   </item>
 </channel>
 </rss>
