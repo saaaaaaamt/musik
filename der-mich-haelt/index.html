@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Der Mich Hält – SAMT</title>
-<meta name="description" content="Album by SAMT, 1 song. Listen and subscribe.">
+<meta name="description" content="Album von SAMT, 1 Song. Anhören und abonnieren.">
 <meta property="og:type" content="music.album">
 <meta property="og:title" content="Der Mich Hält – SAMT">
-<meta property="og:description" content="Album by SAMT, 1 song. Listen and subscribe.">
+<meta property="og:description" content="Album von SAMT, 1 Song. Anhören und abonnieren.">
 <meta property="og:url" content="https://saaaaaaamt.github.io/musik/der-mich-haelt/">
 <meta property="og:image" content="https://saaaaaaamt.github.io/musik/der-mich-haelt/cover-d4093f38.jpg">
 <link rel="icon" href="cover-d4093f38.jpg">
@@ -38,21 +38,21 @@ audio{width:100%;margin-top:22px;display:block}
 </head>
 <body>
 <main>
-<div class="bild"><img class="cover" src="cover-d4093f38.jpg" alt="Cover of Der Mich Hält">
+<div class="bild"><img class="cover" src="cover-d4093f38.jpg" alt="Cover von Der Mich Hält">
 </div>
 <div>
 <h1>Der Mich Hält</h1>
 <p class="band">SAMT</p>
 <div class="links">
-<a class="btn voll" href="https://musiktunnel.de/app/#abo-https%3A%2F%2Fsaaaaaaamt.github.io%2Fmusik%2Fder-mich-haelt%2Ffeed.xml">Open in Musiktunnel</a>
-<button class="btn" id="kopie" type="button">Copy address</button>
+<a class="btn voll" href="https://musiktunnel.de/app/#abo-https%3A%2F%2Fsaaaaaaamt.github.io%2Fmusik%2Fder-mich-haelt%2Ffeed.xml">In Musiktunnel öffnen</a>
+<button class="btn" id="kopie" type="button">Adresse kopieren</button>
 </div>
 <audio id="ton" controls preload="none" src="01-der-mich-haelt.mp3"></audio>
 <ol>
 <li><button type="button" data-src="01-der-mich-haelt.mp3" data-titel="Der Mich Hält" data-band="SAMT"><span class="n">1</span><span class="t">Der Mich Hält</span><span class="d">2:55</span></button></li>
 </ol>
 
-<p class="klein" style="margin-top:30px">Using Musiktunnel from your home screen or as a program? Copy the address and paste it there. The album also plays in podcast apps, using this address: <a href="feed.xml">RSS</a></p>
+<p class="klein" style="margin-top:30px">Du nutzt Musiktunnel vom Home-Bildschirm oder als Programm? Kopiere die Adresse und füge sie dort ein. Das Album läuft auch in Podcast-Apps, mit dieser Adresse: <a href="feed.xml">RSS</a></p>
 </div>
 </main>
 <script>
@@ -67,7 +67,7 @@ ton.onended = function () { if (jetzt + 1 < songs.length) spiele(jetzt + 1); };
 ton.onplay = zeige;
 document.getElementById('kopie').onclick = function () {
   var b = this, adresse = location.protocol === 'file:' ? 'https://saaaaaaamt.github.io/musik/der-mich-haelt/' : location.href.split(/[?#]/)[0];
-  navigator.clipboard.writeText(adresse).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy address'; }, 2500); }, function () { prompt('Address of the album', adresse); });
+  navigator.clipboard.writeText(adresse).then(function () { b.textContent = 'Kopiert'; setTimeout(function () { b.textContent = 'Adresse kopieren'; }, 2500); }, function () { prompt('Adresse des Albums', adresse); });
 };
 </script>
 </body>
